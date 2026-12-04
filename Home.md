@@ -1,5 +1,7 @@
 [Welcome to the ssh-generator wiki!](https://github.com/uoxyc/ssh-generator/wiki/Home/)
 
+lokalt: G:\Clones_github\SSH-generator
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![npm version](https://badge.fury.io/js/ssh-generator.svg)](https://badge.fury.io/js/ssh-generator)
 [![Open Source Love](https://badges.frapsoft.com/os/v3/open-source.svg?v=103)](https://github.com/ellerbrock/open-source-badges/)
